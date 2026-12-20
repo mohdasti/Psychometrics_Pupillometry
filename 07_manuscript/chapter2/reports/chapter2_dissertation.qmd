@@ -276,6 +276,7 @@ A third, the capacity account, holds that concurrent demands compete for limited
 ```{r}
 #| label: fig-predictions
 #| fig-pos: "H"
+#| fig-scap: "Predicted effect of high physical effort on the psychometric function under each account"
 #| fig-cap: "Predicted effect of high physical effort on the psychometric function under each account, for illustration only. Lines and points show the probability of reporting \"different\" at each offset level and on catch trials (identical stimuli) under low and high physical effort. (A) Criterion account: fewer \"different\" responses by the same amount on the probit scale at every offset and on catch trials, with the shape of the function unchanged. (B) Sensitivity account: a shallower function, with no fewer \"different\" responses on catch trials. (C) Capacity account: a reduction concentrated at the smallest offsets and absent at the largest offset and on catch trials. The same predictions are shown as effects on the model's scale in @fig-effort-by-offset, panel A."
 #| fig-width: 7.2
 #| fig-height: 2.9
